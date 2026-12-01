@@ -320,3 +320,10 @@ h3 { font-weight: 500; letter-spacing: -0.03em; color: var(--white); }
 @media (max-width: 640px) { .stats.post-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); } .post-stats .stat b { font-size: 26px; } .post-stats .stat:nth-child(2) { border-left: 1px solid var(--line); } }
 .dl { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
 .post-body a.u { color: var(--white); text-decoration: underline; text-underline-offset: 3px; }
+.reader { margin-top: clamp(56px, 8vw, 104px); scroll-margin-top: 90px; }
+.reader-bar { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 18px; }
+.reader iframe { display: block; width: 100%; height: min(86vh, 980px); border: 1px solid var(--line); border-radius: 22px; background: #fff; }
+.reader-note { margin-top: 14px; font-size: 13.5px; color: #8a8a8a; }
+.reader-note a.u { color: var(--white); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 640px) { .reader iframe { height: 70vh; border-radius: 16px; } }
+.biblio a.u { color: var(--white); white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; margin-left: 6px; }
