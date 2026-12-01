@@ -318,3 +318,5 @@ h3 { font-weight: 500; letter-spacing: -0.03em; color: var(--white); }
   .post-stats .stat span { font-size: 12px; }
 }
 @media (max-width: 640px) { .stats.post-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); } .post-stats .stat b { font-size: 26px; } .post-stats .stat:nth-child(2) { border-left: 1px solid var(--line); } }
+.dl { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
+.post-body a.u { color: var(--white); text-decoration: underline; text-underline-offset: 3px; }
