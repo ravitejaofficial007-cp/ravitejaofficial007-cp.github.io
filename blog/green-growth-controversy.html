@@ -32,7 +32,7 @@
   <h1 class="stack reveal">What is green growth,<br><span class="dim">and can it save 1.5 °C?</span></h1>
   <p class="lead reveal">A controversy analysis written for the course Sciences and Technology in the Anthropocene at emlyon (instructor: Valerie Arnhold). Four papers, one disagreement about how to count carbon, and an open question.</p>
   <div class="btns reveal dl">
-    <a class="pill roll" href="#read"><span data-t="Read online">Read online</span></a>
+    <button class="pill roll" type="button" data-reader><span data-t="Read online">Read online</span></button>
     <a class="pill solid roll" href="../assets/papers/Green-Growth-Controversy-Analysis.pdf" download><span data-t="Download PDF">Download PDF</span></a>
     <a class="pill roll" href="../assets/papers/Green-Growth-Controversy-Analysis.docx" download><span data-t="Download Word">Download Word</span></a>
   </div>
@@ -50,7 +50,7 @@
       <li><b>2023</b><span>Vogel &amp; Hickel</span><em>Decoupling is happening, but far from Paris-compliant.</em></li>
     </ol>
   </div>
-  <div class="post-body reveal">
+  <div class="post-body">
     <h2><i>(01)</i> Introduction</h2>
     <p>I had been reading articles on climate action and on how global temperatures might be held at a level that keeps the planet habitable. That led to one question: what is green growth, and can it help us get there?</p>
     <p>Many actors are involved. International organisations such as the OECD, the IEA and the UNFCCC shape the policy side. On the research side are scholars from the Catalan Research Institute in Barcelona, the University of Copenhagen, Copenhagen Business School, BI Norwegian Business School and Hanken School of Economics, who range from activist scholars to critics of environmental accounting to pro-environmental policy researchers.</p>
@@ -105,13 +105,10 @@
       <li>Vogel, Jefim, and Jason Hickel. “Is Green Growth Happening?” <em>The Lancet Planetary Health</em> 7, no. 1 (2023): e90–e101. <a class="u ext" href="https://doi.org/10.1016/S2542-5196(23)00174-2" target="_blank" rel="noopener">View &#8599;</a></li>
     </ul>
   </div>
-  <section class="reader reveal" id="read" aria-label="Read the full paper online">
-    <div class="reader-bar">
-      <p class="tag">The full paper &nbsp;/ 15 pages</p>
-      <a class="pill roll" href="../assets/papers/Green-Growth-Controversy-Analysis.pdf" target="_blank" rel="noopener"><span data-t="Open full screen">Open full screen</span></a>
-    </div>
-    <iframe src="../assets/papers/Green-Growth-Controversy-Analysis.pdf#view=FitH" title="Controversy analysis: What is green growth?" loading="lazy"></iframe>
-    <p class="reader-note">Can't see the paper here? <a class="u" href="../assets/papers/Green-Growth-Controversy-Analysis.pdf" target="_blank" rel="noopener">Open it in a new tab</a>, or download it above.</p>
+  <section class="reader-launch card reveal" id="read" aria-label="Read the full paper online">
+    <p class="tag">The full paper &nbsp;/ 15 pages</p>
+    <h2>Read it here, full screen.</h2>
+    <button class="pill solid roll" type="button" data-reader><span data-t="Read online">Read online</span></button>
   </section>
 </article>
 </main>
@@ -135,6 +132,19 @@
 </button>
 <p class="chat-tip card" id="chat-tip" role="status" hidden>Chat assistant coming soon.</p>
 
+
+<div class="reader" id="reader" role="dialog" aria-modal="true" aria-label="Controversy analysis, full paper" hidden>
+  <div class="reader-bar">
+    <p class="tag">Controversy analysis &nbsp;/ <span id="reader-count">15 pages</span></p>
+    <div class="reader-actions">
+      <a class="pill roll" href="../assets/papers/Green-Growth-Controversy-Analysis.pdf" download><span data-t="Download">Download</span></a>
+      <button class="pill solid roll" type="button" id="reader-close"><span data-t="Close">Close</span></button>
+    </div>
+  </div>
+  <div class="reader-scroll" id="reader-scroll" tabindex="0"><div class="reader-pages" id="reader-pages"></div><p class="reader-status" id="reader-status">Loading the paper…</p></div>
+</div>
+<script src="../assets/vendor/pdfjs/pdf.min.js" defer></script>
+<script src="../assets/js/reader.js?v=20261201b" defer></script>
 <script src="../assets/js/main.js?v=20261201a" defer></script>
 </body>
 </html>
