@@ -348,3 +348,12 @@ html[lang="fr"] .wordmark.slogan { font-size: clamp(34px, 7.2vw, 124px); }
 @media (max-width: 640px) { html[lang="fr"] .wordmark.slogan { font-size: 9.6vw; } }
 .wordmark.slogan, html[lang="fr"] .wordmark.slogan { font-size: clamp(56px, 13vw, 230px); }
 @media (max-width: 640px) { .wordmark.slogan, html[lang="fr"] .wordmark.slogan { font-size: 17vw; } .wordmark.slogan span { display: block; } }
+.tbl { overflow-x: auto; margin: 6px 0 26px; border: 1px solid var(--line); border-radius: 18px; }
+.tbl table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 460px; }
+.tbl th { text-align: left; font-weight: 500; font-size: 12px; letter-spacing: .09em; text-transform: uppercase; color: #8a8a8a; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+.tbl td { padding: 13px 18px; color: #d4d4d4; border-bottom: 1px solid rgba(255,255,255,.07); }
+.tbl tr:last-child td { border-bottom: 0; }
+.chart-card { margin: 8px 0 26px; padding: clamp(16px, 3vw, 30px); }
+.rate-chart { width: 100%; height: auto; display: block; }
+.chart-note { margin-top: 12px; font-size: 13px; color: #8a8a8a; }
+.btns.dl { justify-content: flex-start; margin-top: 28px; margin-bottom: 8px; }
